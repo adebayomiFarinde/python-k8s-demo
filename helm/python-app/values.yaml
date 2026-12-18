@@ -2,7 +2,7 @@ replicaCount: 2
 
 image:
   repository: python-k8s-demo
-  tag: v1
+  tag: v3
   pullPolicy: Never
 
 service:
