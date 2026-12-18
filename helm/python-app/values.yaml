@@ -1,0 +1,14 @@
+replicaCount: 2
+
+image:
+  repository: python-k8s-demo
+  tag: v1
+  pullPolicy: Never
+
+service:
+  port: 80
+  targetPort: 5000
+
+gateway:
+  enabled: true
+  className: eg
