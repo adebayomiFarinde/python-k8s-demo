@@ -27,7 +27,7 @@ spec:
 
           readinessProbe:
             httpGet:
-              path: /api/v1health
+              path: /api/v1/health
               port: 5000
             initialDelaySeconds: 2
             periodSeconds: 5
