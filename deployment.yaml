@@ -19,7 +19,7 @@ spec:
     spec:
       containers:
         - name: python-app
-          image: python-k8s-demo:v1
+          image: python-k8s-demo:v3
           imagePullPolicy: Never
 
           ports:
