@@ -17,10 +17,17 @@ def info():
     })
 
 @app.route('/api/v1/healthz')
-
 def health():
 	# Do an actual check here
     return jsonify({'status': 'up'}), 200
+
+@app.route('/health')
+def health():
+    return {"status": "healthy"}, 200
+
+@app.route('/')
+def home():
+    return "Hello from Python Kubernetes Demo!"
 
 
 @app.route('/api/v1/update')
