@@ -29,7 +29,7 @@ spec:
 
           readinessProbe:
             httpGet:
-              path: /health
+              path: /api/v1/health
               port: {{ .Values.service.targetPort }}
             initialDelaySeconds: 2
             periodSeconds: 5
